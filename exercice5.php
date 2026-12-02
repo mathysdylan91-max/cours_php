@@ -2,17 +2,17 @@
 $films = [
     [
         "titre" => "Inception",
-        "annee" => 2010,
+        "année" => 2010,
         "realisateur" => "Christopher Nolan"
     ],
     [
         "titre" => "Le Parrain",
-        "annee" => 1972,
+        "année" => 1972,
         "realisateur" => "Francis Ford Coppola"
     ],
     [
         "titre" => "Pulp Fiction",
-        "annee" => 1994,
+        "année" => 1994,
         "realisateur" => "Quentin Tarantino"
     ]
 ];
@@ -27,12 +27,12 @@ $films = [
     <h1>Ma liste de films</h1>
 
     <ul>
-        <?php foreach ($films as $film): ?>
+        <?php foreach ($films as $film):
             <li>
-                <?= $film["titre"] ?> (<?= $film["annee"] ?>)
+                <?= $film["titre"] ?> (<?= $film["année"] ?>)
                 - réalisé par <?= $film["realisateur"] ?>
             </li>
-        <?php endforeach; ?>
+          ?>
     </ul>
 </body>
 </html>
